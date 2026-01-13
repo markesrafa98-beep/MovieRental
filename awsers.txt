@@ -1,0 +1,10 @@
+First, I changed AddSingleton to AddScoped because .NET cannot safely initialize the service . 
+Using AddSingleton could cause an old database connection to be reused, which may lead to memory issues and security problems
+The difference between SYNC and ASYNC execution is that asynchronous execution prevents thread pool threads from being blocked during
+I/O operations,allowing better resource utilization and scalability.
+To normalize the database, I created a Customer class and changed Rental to use a foreign key,customer_id.
+Getting all movies at once may impact performance and slow down the app. Implementing pagination improves performance and efficiency
+I added UseExceptionHandler in Program.cs to centralize error handling. That way, any unhandled errors will still be caught and displayed
+
+
+
